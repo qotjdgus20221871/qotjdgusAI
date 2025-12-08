@@ -10,7 +10,7 @@ gdjs.evtsExt__Text3D__ShadowOpacity.idToCallbackMap = new Map();
 gdjs.evtsExt__Text3D__ShadowOpacity.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__Text3D__ShadowOpacity.userFunc0x1179e98 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__Text3D__ShadowOpacity.userFunc0xa9ae80 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 /** @type {gdjs.TextRuntimeObject} */
 const object = objects[0];
@@ -25,7 +25,7 @@ gdjs.evtsExt__Text3D__ShadowOpacity.eventsList0 = function(runtimeScene, eventsF
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__Text3D__ShadowOpacity.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__Text3D__ShadowOpacity.GDObjectObjects1;
-gdjs.evtsExt__Text3D__ShadowOpacity.userFunc0x1179e98(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__Text3D__ShadowOpacity.userFunc0xa9ae80(runtimeScene, objects, eventsFunctionContext);
 
 }
 

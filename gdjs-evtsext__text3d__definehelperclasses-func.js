@@ -9,7 +9,7 @@ gdjs.evtsExt__Text3D__DefineHelperClasses = {};
 gdjs.evtsExt__Text3D__DefineHelperClasses.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__Text3D__DefineHelperClasses.userFunc0xa43fd8 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__Text3D__DefineHelperClasses.userFunc0x10117e8 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 if (gdjs.__text3DExtension) {
     return;
@@ -6248,7 +6248,7 @@ gdjs.evtsExt__Text3D__DefineHelperClasses.eventsList0 = function(runtimeScene, e
 {
 
 
-gdjs.evtsExt__Text3D__DefineHelperClasses.userFunc0xa43fd8(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__Text3D__DefineHelperClasses.userFunc0x10117e8(runtimeScene, eventsFunctionContext);
 
 }
 

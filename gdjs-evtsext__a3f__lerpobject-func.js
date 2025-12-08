@@ -23,7 +23,7 @@ gdjs.evtsExt__A3F__LerpObject.GDTargetObjects2= [];
 gdjs.evtsExt__A3F__LerpObject.GDTargetObjects3= [];
 
 
-gdjs.evtsExt__A3F__LerpObject.userFunc0x173abe0 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__A3F__LerpObject.userFunc0xffd1b8 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 const Object2D = objects[0];
 const Object3D = Object2D.get3DRendererObject();
@@ -72,7 +72,7 @@ gdjs.copyArray(gdjs.evtsExt__A3F__LerpObject.GDObjectObjects2, gdjs.evtsExt__A3F
 
 
 const objects = gdjs.evtsExt__A3F__LerpObject.GDObjectObjects3;
-gdjs.evtsExt__A3F__LerpObject.userFunc0x173abe0(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__A3F__LerpObject.userFunc0xffd1b8(runtimeScene, objects, eventsFunctionContext);
 
 }
 

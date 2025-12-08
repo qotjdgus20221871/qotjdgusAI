@@ -20,7 +20,7 @@ gdjs.evtsExt__A3F__OutputHierarchy.GDObjectObjects2= [];
 gdjs.evtsExt__A3F__OutputHierarchy.GDObjectObjects3= [];
 
 
-gdjs.evtsExt__A3F__OutputHierarchy.userFunc0xfcdb78 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__A3F__OutputHierarchy.userFunc0x1007490 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 const Object3D = objects[0].get3DRendererObject();
 const L = gdjs._A3F.DumpChildren(Object3D);
@@ -37,7 +37,7 @@ gdjs.copyArray(gdjs.evtsExt__A3F__OutputHierarchy.GDObjectObjects2, gdjs.evtsExt
 
 
 const objects = gdjs.evtsExt__A3F__OutputHierarchy.GDObjectObjects3;
-gdjs.evtsExt__A3F__OutputHierarchy.userFunc0xfcdb78(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__A3F__OutputHierarchy.userFunc0x1007490(runtimeScene, objects, eventsFunctionContext);
 
 }
 

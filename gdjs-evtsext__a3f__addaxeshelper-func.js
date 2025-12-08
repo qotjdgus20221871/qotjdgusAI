@@ -20,7 +20,7 @@ gdjs.evtsExt__A3F__AddAxesHelper.GDObjectObjects2= [];
 gdjs.evtsExt__A3F__AddAxesHelper.GDObjectObjects3= [];
 
 
-gdjs.evtsExt__A3F__AddAxesHelper.userFunc0xf3a610 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__A3F__AddAxesHelper.userFunc0x1009d50 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 const Object3D = objects[0].get3DRendererObject();
 //
@@ -36,7 +36,7 @@ gdjs.copyArray(gdjs.evtsExt__A3F__AddAxesHelper.GDObjectObjects2, gdjs.evtsExt__
 
 
 const objects = gdjs.evtsExt__A3F__AddAxesHelper.GDObjectObjects3;
-gdjs.evtsExt__A3F__AddAxesHelper.userFunc0xf3a610(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__A3F__AddAxesHelper.userFunc0x1009d50(runtimeScene, objects, eventsFunctionContext);
 
 }
 

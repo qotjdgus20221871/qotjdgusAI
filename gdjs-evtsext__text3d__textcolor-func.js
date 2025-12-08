@@ -10,7 +10,7 @@ gdjs.evtsExt__Text3D__TextColor.idToCallbackMap = new Map();
 gdjs.evtsExt__Text3D__TextColor.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__Text3D__TextColor.userFunc0xa420f0 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__Text3D__TextColor.userFunc0xa95548 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 /** @type {gdjs.TextRuntimeObject} */
 const object = objects[0];
@@ -25,7 +25,7 @@ gdjs.evtsExt__Text3D__TextColor.eventsList0 = function(runtimeScene, eventsFunct
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__Text3D__TextColor.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__Text3D__TextColor.GDObjectObjects1;
-gdjs.evtsExt__Text3D__TextColor.userFunc0xa420f0(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__Text3D__TextColor.userFunc0xa95548(runtimeScene, objects, eventsFunctionContext);
 
 }
 
